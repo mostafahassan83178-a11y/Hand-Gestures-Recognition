@@ -1,0 +1,9 @@
+tensorflow>=2.15
+numpy
+opencv-python-headless
+streamlit>=1.32
+streamlit-webrtc
+av
+matplotlib
+scikit-learn
+pandas
